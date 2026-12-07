@@ -1,5 +1,9 @@
 # Ignore macOS system files used to store folder metadata
 .DS_Store
 
-.ok_history
 __pycache__/
+# CS61A OK autograder
+.ok_messages
+.ok_storage
+.ok_history
+.ok_backup
