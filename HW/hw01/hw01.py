@@ -1,5 +1,6 @@
 from operator import add, sub
 
+
 def a_plus_abs_b(a, b):
     """Return a+abs(b), but without calling abs.
 
@@ -13,10 +14,11 @@ def a_plus_abs_b(a, b):
     3
     """
     if b < 0:
-        f = _____
+        f = sub
     else:
-        f = _____
+        f = add
     return f(a, b)
+
 
 def a_plus_abs_b_syntax_check():
     """Check that you didn't change the return statement of a_plus_abs_b.
@@ -42,7 +44,8 @@ def two_of_three(i, j, k):
     >>> two_of_three(5, 5, 5)
     50
     """
-    return _____
+    return sub(add(add(i * i, j * j), k * k), max(i, j, k) * max(i, j, k))
+
 
 def two_of_three_syntax_check():
     """Check that your two_of_three code consists of nothing but a return statement.
@@ -67,6 +70,13 @@ def largest_factor(n):
     """
     "*** YOUR CODE HERE ***"
 
+    # for i in rang(n // 2, 1, -1) GCF can never be greater than n // 2
+    for i in range(n - 1, 1, -1):
+        if n % i == 0:
+            return i
+
+    return 1
+
 
 def hailstone(n):
     """Print the hailstone sequence starting at n and return its
@@ -89,3 +99,13 @@ def hailstone(n):
     """
     "*** YOUR CODE HERE ***"
 
+    steps = 1
+    while n != 1:
+        print(n)
+        if n % 2 == 0:
+            n //= 2
+        else:
+            n = n * 3 + 1
+        steps += 1
+    print(1)
+    return steps
