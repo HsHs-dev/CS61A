@@ -8,7 +8,7 @@ def digit(n, k):
     >>> digit(3579, 10)
     0
     """
-    return ____
+    return n // pow(10, k) % 10
 
 
 def middle(a, b, c):
@@ -26,7 +26,7 @@ def middle(a, b, c):
     >>> middle(30, 5, 40)
     30
     """
-    return ____
+    return (a + b + c) - (max(a, b, c) + min(a, b, c))
 
 
 def falling(n, k):
@@ -42,6 +42,14 @@ def falling(n, k):
     1
     """
     "*** YOUR CODE HERE ***"
+
+    result = 1
+    while k > 0:
+        result = result * n
+        n = n - 1
+        k = k - 1
+
+    return result
 
 
 def divisible_by_k(n, k):
@@ -66,6 +74,16 @@ def divisible_by_k(n, k):
     """
     "*** YOUR CODE HERE ***"
 
+    printed = 0
+    current = k  # instead of starting at 1 and incrementing 1, we know that the numbers divisible by k are k, 2k, 3k, ...
+    while current <= n:
+        if current % k == 0:
+            print(current)
+            printed = printed + 1
+        current = current + k
+
+    return printed
+
 
 def sum_digits(y):
     """Sum all the digits of y.
@@ -81,6 +99,19 @@ def sum_digits(y):
     6
     """
     "*** YOUR CODE HERE ***"
+
+    # total = 0
+    # while y:
+    # digit = y % 10
+    # total += digit
+    # y = y // 10
+
+    # y, digit = divmod(y, 10)
+    # total += digit
+
+    # return total
+
+    return sum(int(digit) for digit in str(y))
 
 
 def double_eights(n):
@@ -100,3 +131,11 @@ def double_eights(n):
     """
     "*** YOUR CODE HERE ***"
 
+    # num_str = str(n)
+    # for i in range(len(num_str) - 1):
+    #     if num_str[i] == "8" and num_str[i + 1] == "8":
+    #         return True
+    #
+    # return False
+
+    return "88" in str(n)
