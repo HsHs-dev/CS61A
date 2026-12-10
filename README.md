@@ -61,7 +61,7 @@ The assignments can be tested locally using the course's OK autograder by runnin
 ## Discussions
 
 - [x] Discussion 00: Getting Started
-- [ ] Discussion 01: Control, Environment Diagrams
+- [x] Discussion 01: Control, Environment Diagrams
 - [ ] Discussion 02: Environment Diagrams, Higher-Order Functions
 - [ ] Discussion 03: Recursion
 - [ ] Discussion 04: Tree Recursion

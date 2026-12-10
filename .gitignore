@@ -7,3 +7,5 @@ __pycache__/
 .ok_storage
 .ok_history
 .ok_backup
+
+test.py
