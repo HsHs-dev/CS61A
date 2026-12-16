@@ -46,7 +46,7 @@ The assignments can be tested locally using the course's OK autograder by runnin
 
 - [x] Lab 00: Getting Started
 - [x] Lab 01: Functions
-- [ ] Lab 02: Higher-Order Functions, Lambda Expressions
+- [x] Lab 02: Higher-Order Functions, Lambda Expressions
 - [ ] Lab 03: Recursion, Python Lists
 - [ ] Lab 04: Tree Recursion, Data Abstraction
 - [ ] Lab 05: Iterators, Mutability
