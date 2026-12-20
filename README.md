@@ -78,7 +78,7 @@ The assignments can be tested locally using the course's OK autograder by runnin
 
 - [x] HW 01: Functions, Control
 - [x] HW 02: Higher-Order Functions
-- [ ] HW 03: Recursion, Tree Recursion
+- [x] HW 03: Recursion, Tree Recursion
 - [ ] HW 04: Sequences, Data Abstraction, Trees
 - [ ] HW 05: Generators
 - [ ] HW 06: Object-Oriented Programming, Linked Lists
