@@ -47,7 +47,7 @@ The assignments can be tested locally using the course's OK autograder by runnin
 - [x] Lab 00: Getting Started
 - [x] Lab 01: Functions
 - [x] Lab 02: Higher-Order Functions, Lambda Expressions
-- [ ] Lab 03: Recursion, Python Lists
+- [x] Lab 03: Recursion, Python Lists
 - [ ] Lab 04: Tree Recursion, Data Abstraction
 - [ ] Lab 05: Iterators, Mutability
 - [ ] Lab 06: Object-Oriented Programming
@@ -90,7 +90,7 @@ The assignments can be tested locally using the course's OK autograder by runnin
 
 ## Projects
 
-- [ ] Project 1: Hog — Building a dice game using functional abstraction.
+- [x] Project 1: Hog — Building a dice game using functional abstraction.
 - [ ] Project 2: Cats — Building a typing speed test with autocorrect.
 - [ ] Project 3: Ants vs. SomeBees — Building a tower defense game inspired by Plants vs. Zombies using object-oriented programming.
 - [ ] Project 4: Scheme — Implementing a Scheme interpreter from scratch in Python.
